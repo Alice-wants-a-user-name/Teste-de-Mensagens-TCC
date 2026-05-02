@@ -1,0 +1,47 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                }
+            ],
+            "className": "UdpSocketSend",
+            "lineNumber": 6,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "carMode",
+                            "type": "int"
+                        },
+                        {
+                            "name": "IP",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "Port",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 12,
+                    "name": "SendMessage",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "UdpSocketSend",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "udpSocketSend.h",
+    "outputRevision": 69
+}

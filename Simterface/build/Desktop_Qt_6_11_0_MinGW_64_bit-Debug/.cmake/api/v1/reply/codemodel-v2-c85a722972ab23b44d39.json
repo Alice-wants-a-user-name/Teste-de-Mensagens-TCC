@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-aba4717e5a192972439a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Simterface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-73ecac43a3b017daea6c.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-2d306d235eeb3b5a3085.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-66fa6957e75c4bcbbf4b.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-f6553b9f7809fd86afa4.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-1b55fcb8d17712143bb1.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface-Debug-180453528cf446ebe2a5.json",
+					"name" : "appSimterface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_autogen-Debug-d2d00e96bb460a27e00b.json",
+					"name" : "appSimterface_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_autogen_timestamp_deps-Debug-ee14fd9f787f2ecba24f.json",
+					"name" : "appSimterface_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_copy_qml-Debug-c7fcbed6804283e031c6.json",
+					"name" : "appSimterface_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_copy_res-Debug-c16f4a32e81bacf62cf8.json",
+					"name" : "appSimterface_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_qmlimportscan-Debug-08e689f80f90a1509a32.json",
+					"name" : "appSimterface_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_qmllint-Debug-ed56d4adbbdb4b69b3db.json",
+					"name" : "appSimterface_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_qmllint_json-Debug-c774a4d6b93e6aa54748.json",
+					"name" : "appSimterface_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_qmllint_module-Debug-b737df73072f9b6e2d80.json",
+					"name" : "appSimterface_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimterface_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimterface_qmltyperegistration-Debug-f17a7d3767ea4845bb5b.json",
+					"name" : "appSimterface_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-109b1d354a1fb1a8d38a.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-ae041bfbe3ccf3048b9a.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-dcda1775b1618706fc50.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appSimterface_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appSimterface_aotstats_target-Debug-2c6f0bada0888b9c3ddb.json",
+					"name" : "module_appSimterface_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

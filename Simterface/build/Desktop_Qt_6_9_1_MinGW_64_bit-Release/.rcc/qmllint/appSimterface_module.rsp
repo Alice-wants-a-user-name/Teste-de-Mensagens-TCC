@@ -1,0 +1,10 @@
+-I
+C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_9_1_MinGW_64_bit-Release
+-I
+C:/Qt/6.9.1/mingw_64/qml
+--resource
+C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_9_1_MinGW_64_bit-Release/.qt/rcc/qmake_Simterface.qrc
+--resource
+C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_9_1_MinGW_64_bit-Release/.qt/rcc/appSimterface_raw_qml_0.qrc
+--module
+Simterface

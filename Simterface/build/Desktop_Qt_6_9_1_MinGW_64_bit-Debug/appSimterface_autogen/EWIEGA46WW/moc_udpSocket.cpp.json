@@ -1,0 +1,26 @@
+{
+    "classes": [
+        {
+            "className": "UdpSocket",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "UdpSocket",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "readyRead",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "udpSocket.h",
+    "outputRevision": 69
+}
