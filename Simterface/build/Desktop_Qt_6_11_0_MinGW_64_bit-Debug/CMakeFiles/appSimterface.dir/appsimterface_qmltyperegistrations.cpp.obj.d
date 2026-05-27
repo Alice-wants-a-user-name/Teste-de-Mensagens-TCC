@@ -1,5 +1,5 @@
 CMakeFiles/appSimterface.dir/appsimterface_qmltyperegistrations.cpp.obj: \
- C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\appsimterface_qmltyperegistrations.cpp \
+ C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\appsimterface_qmltyperegistrations.cpp \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqml.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlprivate.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qjsprimitivevalue.h \
@@ -371,8 +371,8 @@ CMakeFiles/appSimterface.dir/appsimterface_qmltyperegistrations.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlregistration.h \
  C:/Qt/6.11.0/mingw_64/include/QtQmlIntegration/qqmlintegration.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlmoduleregistration.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/udpSocketSend.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/includes.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/udpSocketSend.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/includes.h \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iostream \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
@@ -440,9 +440,9 @@ CMakeFiles/appSimterface.dir/appsimterface_qmltyperegistrations.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtCore/qiodevice.h \
  C:/Qt/6.11.0/mingw_64/include/QtNetwork/qhostaddress.h \
  C:/Qt/6.11.0/mingw_64/include/QtCore/QtMath \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/utils.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/simterface.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/udpMessage.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/udpSocket.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/udpSocketSend.h \
- C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Properties.h
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/utils.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/simterface.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/udpMessage.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/udpSocket.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/udpSocketSend.h \
+ C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/Properties.h

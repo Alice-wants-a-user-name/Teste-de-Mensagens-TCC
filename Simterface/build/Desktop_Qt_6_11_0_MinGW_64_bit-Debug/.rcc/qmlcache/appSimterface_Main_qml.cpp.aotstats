@@ -15,42 +15,10 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 22,
-                            "durationMicroseconds": 0,
-                            "functionName": "onSpeedChanged",
-                            "line": 212,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 20,
-                            "durationMicroseconds": 0,
-                            "functionName": "onRpmChanged",
-                            "line": 213,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 57,
-                            "message": "Cannot access value for name carModes"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 53,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 79,
+                            "line": 82,
                             "message": ""
                         },
                         {
@@ -58,7 +26,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onReleased",
-                            "line": 82,
+                            "line": 85,
                             "message": ""
                         },
                         {
@@ -66,7 +34,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 85,
+                            "line": 88,
                             "message": "Cannot access value for name carMode"
                         },
                         {
@@ -74,7 +42,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 74,
+                            "line": 77,
                             "message": ""
                         },
                         {
@@ -82,7 +50,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 75,
+                            "line": 78,
                             "message": ""
                         },
                         {
@@ -90,383 +58,55 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 72,
+                            "line": 75,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 28,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "onPressed",
+                            "line": 121,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onReleased",
+                            "line": 124,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 127,
+                            "message": "Cannot access value for name carMode"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 116,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 117,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 95,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 133,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 135,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onPaint",
-                            "line": 140,
-                            "message": "Cannot access value for name speed"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 139,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 175,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 177,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onPaint",
-                            "line": 182,
-                            "message": "Cannot access value for name rpm"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 181,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 223,
-                            "message": "Cannot access value for name gear"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 225,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 226,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 239,
-                            "message": "Cannot access value for name longitudinal_acceleration"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 240,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 243,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 255,
-                            "message": "Cannot access value for name lateral_acceleration"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 256,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 259,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 272,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 273,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 287,
-                            "message": "Cannot access value for name rpm"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 288,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 289,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 282,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 304,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 305,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 320,
-                            "message": "Cannot access value for name speed"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 321,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 322,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 314,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 335,
-                            "message": "Cannot access value for name brake_pedal"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 336,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 338,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 349,
-                            "message": "Cannot access value for name throttle_pedal"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 350,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 352,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 362,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 366,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 375,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 377,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 388,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 390,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 13,
-                            "durationMicroseconds": 0,
-                            "functionName": "x",
-                            "line": 398,
-                            "message": "Cannot access value for name lateral_acceleration"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 13,
-                            "durationMicroseconds": 0,
-                            "functionName": "y",
-                            "line": 399,
-                            "message": "Cannot access value for name longitudinal_acceleration"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 401,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 403,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 410,
+                            "line": 114,
                             "message": ""
                         },
                         {
@@ -474,7 +114,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 417,
+                            "line": 461,
                             "message": "Cannot access value for name ipSend"
                         },
                         {
@@ -482,7 +122,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "onAccepted",
-                            "line": 421,
+                            "line": 465,
                             "message": "Cannot find name ipSend"
                         },
                         {
@@ -490,23 +130,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 420,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 435,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 443,
+                            "line": 464,
                             "message": ""
                         },
                         {
@@ -514,7 +138,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 450,
+                            "line": 496,
                             "message": "Cannot access value for name ip"
                         },
                         {
@@ -522,7 +146,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "onAccepted",
-                            "line": 454,
+                            "line": 500,
                             "message": "Cannot find name ip"
                         },
                         {
@@ -530,19 +154,11 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 453,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 469,
+                            "line": 499,
                             "message": ""
                         }
                     ],
-                    "filePath": "C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Main.qml"
+                    "filePath": "C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/Main.qml"
                 }
             ],
             "moduleId": "Simterface(appSimterface)"

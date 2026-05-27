@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface
+CMAKE_SOURCE_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for module_appSimterface_aotstats_target.
 
@@ -69,19 +69,19 @@ CMakeFiles/module_appSimterface_aotstats_target: .rcc/qmlcache/module_appSimterf
 
 .rcc/qmlcache/module_appSimterface.aotstats: .rcc/qmlcache/appSimterface_Main_qml.cpp.aotstats
 .rcc/qmlcache/module_appSimterface.aotstats: .rcc/qmlcache/module_appSimterface.aotstatslist
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appSimterface.aotstats"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/module_appSimterface.aotstatslist C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/module_appSimterface.aotstats
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appSimterface.aotstats"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/module_appSimterface.aotstatslist C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/module_appSimterface.aotstats
 
 .rcc/qmlcache/appSimterface_Main_qml.cpp: C:/Qt/6.11.0/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/appSimterface_Main_qml.cpp: C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Main.qml
+.rcc/qmlcache/appSimterface_Main_qml.cpp: C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/Main.qml
 .rcc/qmlcache/appSimterface_Main_qml.cpp: .qt/rcc/qmake_Simterface.qrc
 .rcc/qmlcache/appSimterface_Main_qml.cpp: .qt/rcc/appSimterface_raw_qml_0.qrc
 .rcc/qmlcache/appSimterface_Main_qml.cpp: .qt/rcc/appSimterface_raw_res_0.qrc
 .rcc/qmlcache/appSimterface_Main_qml.cpp: Simterface/appSimterface.qmltypes
 .rcc/qmlcache/appSimterface_Main_qml.cpp: Simterface/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating .rcc/qmlcache/appSimterface_Main_qml.cpp, .rcc/qmlcache/appSimterface_Main_qml.cpp.aotstats"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/Simterface/Main.qml -I C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug -I C:/Qt/6.11.0/mingw_64/qml -i C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Simterface/qmldir --resource C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qmake_Simterface.qrc --resource C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/appSimterface_raw_qml_0.qrc --resource C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/appSimterface_raw_res_0.qrc --dump-aot-stats --module-id=Simterface(appSimterface) -o C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/appSimterface_Main_qml.cpp C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Main.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating .rcc/qmlcache/appSimterface_Main_qml.cpp, .rcc/qmlcache/appSimterface_Main_qml.cpp.aotstats"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/Simterface/Main.qml -I C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug -I C:/Qt/6.11.0/mingw_64/qml -i C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Simterface/qmldir --resource C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qmake_Simterface.qrc --resource C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/appSimterface_raw_qml_0.qrc --resource C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/appSimterface_raw_res_0.qrc --dump-aot-stats --module-id=Simterface(appSimterface) -o C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/appSimterface_Main_qml.cpp C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/Main.qml
 
 .rcc/qmlcache/appSimterface_Main_qml.cpp.aotstats: .rcc/qmlcache/appSimterface_Main_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\appSimterface_Main_qml.cpp.aotstats
@@ -102,6 +102,6 @@ CMakeFiles/module_appSimterface_aotstats_target.dir/clean:
 .PHONY : CMakeFiles/module_appSimterface_aotstats_target.dir/clean
 
 CMakeFiles/module_appSimterface_aotstats_target.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\module_appSimterface_aotstats_target.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\module_appSimterface_aotstats_target.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/module_appSimterface_aotstats_target.dir/depend
 

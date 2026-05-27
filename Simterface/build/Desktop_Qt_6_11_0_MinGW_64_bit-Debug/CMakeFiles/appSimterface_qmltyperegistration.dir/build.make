@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface
+CMAKE_SOURCE_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appSimterface_qmltyperegistration.
 
@@ -77,34 +77,34 @@ appsimterface_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6netwo
 appsimterface_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6quick_metatypes.json
 appsimterface_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6gui_metatypes.json
 appsimterface_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6opengl_metatypes.json
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appSimterface"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Simterface/appSimterface.qmltypes --import-name=Simterface --major-version=1 --minor-version=0 @C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/qmltypes/appSimterface_foreign_types.txt -o C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appsimterface_qmltyperegistrations.cpp C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes/appSimterface.qmltypes
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appSimterface"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Simterface/appSimterface.qmltypes --import-name=Simterface --major-version=1 --minor-version=0 @C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/qmltypes/appSimterface_foreign_types.txt -o C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appsimterface_qmltyperegistrations.cpp C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes/appSimterface.qmltypes
 
 Simterface/appSimterface.qmltypes: appsimterface_qmltyperegistrations.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate Simterface\appSimterface.qmltypes
 
 meta_types/qt6appsimterface_metatypes.json: meta_types/qt6appsimterface_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6appsimterface_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6appsimterface_metatypes.json"
 	C:\Qt\Tools\CMake_64\bin\cmake.exe -E true
 
 meta_types/qt6appsimterface_metatypes.json.gen: C:/Qt/6.11.0/mingw_64/bin/moc.exe
 meta_types/qt6appsimterface_metatypes.json.gen: meta_types/appSimterface_json_file_list.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target appSimterface"
-	C:\Qt\6.11.0\mingw_64\bin\moc.exe -o C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json.gen --collect-json @C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json.gen C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target appSimterface"
+	C:\Qt\6.11.0\mingw_64\bin\moc.exe -o C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json.gen --collect-json @C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json.gen C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appsimterface_metatypes.json
 
 meta_types/appSimterface_json_file_list.txt: C:/Qt/6.11.0/mingw_64/bin/cmake_automoc_parser.exe
 meta_types/appSimterface_json_file_list.txt: appSimterface_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target appSimterface"
-	C:\Qt\6.11.0\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/AutogenInfo.json --output-file-path C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt --timestamp-file-path C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appSimterface_autogen/include
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target appSimterface"
+	C:\Qt\6.11.0\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/AutogenInfo.json --output-file-path C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt --timestamp-file-path C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appSimterface_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appSimterface_autogen/include
 
 appSimterface_autogen/timestamp: C:/Qt/6.11.0/mingw_64/bin/moc.exe
 appSimterface_autogen/timestamp: CMakeFiles/appSimterface_qmltyperegistration.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target appSimterface"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/AutogenInfo.json Debug
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appSimterface_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target appSimterface"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appSimterface_autogen.dir/AutogenInfo.json Debug
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appSimterface_autogen/timestamp
 
 appSimterface_qmltyperegistration: CMakeFiles/appSimterface_qmltyperegistration
 appSimterface_qmltyperegistration: Simterface/appSimterface.qmltypes
@@ -125,6 +125,6 @@ CMakeFiles/appSimterface_qmltyperegistration.dir/clean:
 .PHONY : CMakeFiles/appSimterface_qmltyperegistration.dir/clean
 
 CMakeFiles/appSimterface_qmltyperegistration.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appSimterface_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appSimterface_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appSimterface_qmltyperegistration.dir/depend
 

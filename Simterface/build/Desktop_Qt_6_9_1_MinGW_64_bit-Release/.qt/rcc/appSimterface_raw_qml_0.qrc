@@ -1,8 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/Simterface/">
-    <file alias="Main.qml">C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Main.qml</file>
-    <file alias="resources.qrc">C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/resources.qrc</file>
-    <file alias="Images/Certidao.png">C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Images/Certidao.png</file>
-  </qresource>
-</RCC>
-

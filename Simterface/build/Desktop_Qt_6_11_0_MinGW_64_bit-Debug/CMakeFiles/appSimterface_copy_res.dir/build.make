@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface
+CMAKE_SOURCE_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appSimterface_copy_res.
 
@@ -68,10 +68,10 @@ include CMakeFiles/appSimterface_copy_res.dir/progress.make
 CMakeFiles/appSimterface_copy_res: .qt/appSimterface_res.txt
 
 .qt/appSimterface_res.txt: C:/Qt/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
-.qt/appSimterface_res.txt: C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/resources.qrc
-.qt/appSimterface_res.txt: C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/Images/Certidao.png
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appSimterface qml resources into build dir"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/kaiqu/Documents/Simterface/Simterface-2.0/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/appSimterface_res.cmake -P C:/Qt/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
+.qt/appSimterface_res.txt: C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/resources.qrc
+.qt/appSimterface_res.txt: C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/Images/Certidao.png
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appSimterface qml resources into build dir"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=C:/Users/MariaEduardadaSilvaN/Music/TCC/Teste-de-Mensagens-TCC/Simterface/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/appSimterface_res.cmake -P C:/Qt/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 
 appSimterface_copy_res: .qt/appSimterface_res.txt
 appSimterface_copy_res: CMakeFiles/appSimterface_copy_res
@@ -87,6 +87,6 @@ CMakeFiles/appSimterface_copy_res.dir/clean:
 .PHONY : CMakeFiles/appSimterface_copy_res.dir/clean
 
 CMakeFiles/appSimterface_copy_res.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\kaiqu\Documents\Simterface\Simterface-2.0\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appSimterface_copy_res.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\MariaEduardadaSilvaN\Music\TCC\Teste-de-Mensagens-TCC\Simterface\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appSimterface_copy_res.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appSimterface_copy_res.dir/depend
 

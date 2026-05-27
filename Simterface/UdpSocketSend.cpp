@@ -53,80 +53,109 @@ void UdpSocketSend::SendMessage(int carMode, QString IP, int Port){
 
     //Define as variaveis que serao enviadas
     data_handler_16 Id;
-    data_handler_64 Engine_Power;
-    data_handler_64 Suspension_Damp;
-    data_handler_64 Tire_Height;
-    data_handler_64 Suspension_Stiffness;
-    data_handler_64 Engine_MaxTorq;
+    data_handler_64 AEB;
+    data_handler_64 LKA;
+    data_handler_64 LCA;
+    data_handler_64 ACC;
+    data_handler_64 Turn_indicator;
     data_handler_64 Car_Height;
-    data_handler_64 Car_Width;
-    data_handler_64 Car_Mode;
+    data_handler_64 speed_acc;
+    data_handler_64 emergency;
+    data_handler_64 speed;
+    data_handler_64 rpm;
+
     //data_handler_64 Car_Model;
 
     datagram.resize(18);
 
     switch(carMode){
         case 0 /*Sportivo*/:
-            Engine_Power._double = 0; //AEB
-            Suspension_Damp._double = 0; //LKA
-            Tire_Height._double = 0; //LCA
-            Suspension_Stiffness._double  = 0; //ACC
-            Engine_MaxTorq._double  = 0; //TURN_INDICATOR
-            Car_Height._double = -1; //DISTANCE_FROM_CENTER_OF_LANE
-            Car_Width._double = 0; //7
-            Car_Mode._double = 0; //ADAS_COMMS_EMERGENCY
+            AEB._double = 0; //AEB
+            LKA._double = 0; //LKA
+            LCA._double = 0; //LCA
+            ACC._double  = 0; //ACC
+            Turn_indicator._double  = 0; //TURN_INDICATOR
+            Car_Height._double = 0; //DISTANCE_FROM_CENTER_OF_LANE
+            speed_acc._double = 0; //7
+            emergency._double = 0; //ADAS_COMMS_EMERGENCY
+            speed._double = 0; //SPEED
+            rpm._double = 0; //RPM
             break;
 
         case 1 /*Fora de Estrada*/:
-            Engine_Power._double = 30;
-            Suspension_Damp._double = 2000;
-            Tire_Height._double = 1;
-            Suspension_Stiffness._double  = 1;
-            Engine_MaxTorq._double  = 1;
-            Car_Height._double = 0;
-            Car_Width._double = 1;
-            Car_Mode._double = 1;
+            AEB._double = 1; //AEB
+            LKA._double = 1; //LKA
+            LCA._double = 1; //LCA
+            ACC._double  = 1; //ACC
+            Turn_indicator._double  = 1; //TURN_INDICATOR
+            Car_Height._double = 1; //DISTANCE_FROM_CENTER_OF_LANE
+            speed_acc._double = 30; //7
+            emergency._double = 1; //ADAS_COMMS_EMERGENCY
+            speed._double = 30; //SPEED
+            rpm._double = 3000; //RPM
             break;
 
         case 2 /*Ergonomico*/:
-            Engine_Power._double = 90;
-            Suspension_Damp._double = 4000;
-            Tire_Height._double = 2;
-            Suspension_Stiffness._double  = 2;
-            Engine_MaxTorq._double  = 2;
-            Car_Height._double = 1;
-            Car_Width._double = 2;
-            Car_Mode._double = 2;
+            AEB._double = 2; //AEB
+            LKA._double = 2; //LKA
+            LCA._double = 2; //LCA
+            ACC._double  = 2; //ACC
+            Turn_indicator._double  = 2; //TURN_INDICATOR
+            Car_Height._double = 2; //DISTANCE_FROM_CENTER_OF_LANE
+            speed_acc._double = 70; //7
+            emergency._double = 2; //ADAS_COMMS_EMERGENCY
+            speed._double = 70; //SPEED
+            rpm._double = 6000; //RPM
             break;
+
         case 3 /*Ergonomico*/:
-            Engine_Power._double = 240;
-            Suspension_Damp._double = 8000;
-            Tire_Height._double = 3;
-            Suspension_Stiffness._double  = 3;
-            Engine_MaxTorq._double  = 3;
-            Car_Height._double = 2;
-            Car_Width._double = 3;
-            Car_Mode._double = 3;
+            AEB._double = 3; //AEB
+            LKA._double = 3; //LKA
+            LCA._double = 3; //LCA
+            ACC._double  = 3; //ACC
+            Turn_indicator._double  = 0; //TURN_INDICATOR
+            Car_Height._double = 3; //DISTANCE_FROM_CENTER_OF_LANE
+            speed_acc._double = 130; //7
+            emergency._double = 3; //ADAS_COMMS_EMERGENCY
+            speed._double = 110; //SPEED
+            rpm._double = 7000; //RPM
+            break;
+
+        case 4 /*Ergonomico*/:
+            AEB._double = 3; //AEB
+            LKA._double = 0; //LKA
+            LCA._double = 3; //LCA
+            ACC._double  = 3; //ACC
+            Turn_indicator._double  = 3; //TURN_INDICATOR
+            Car_Height._double = 0; //DISTANCE_FROM_CENTER_OF_LANE
+            speed_acc._double = 130; //7
+            emergency._double = 0; //ADAS_COMMS_EMERGENCY
+            speed._double = 129; //SPEED
+            rpm._double = 8000; //RPM
             break;
     }
 
     //Envia a mensagem contendo o valor da velocidade maxima do tipo double
-    Id._uint16 = 0;
-    MessageBody(datagram, destine, port, Id, Engine_Power);
-    Id._uint16 = 3;
-    MessageBody(datagram, destine, port, Id, Suspension_Damp);
+    Id._uint16 = 128; //128; //0 velocidade
+    MessageBody(datagram, destine, port, Id, AEB);
+    Id._uint16 = 129; //129; //3 rpm
+    MessageBody(datagram, destine, port, Id, LKA);
     Id._uint16 = 130;
-    MessageBody(datagram, destine, port, Id, Tire_Height);
+    MessageBody(datagram, destine, port, Id, LCA);
     Id._uint16 = 131;
-    MessageBody(datagram, destine, port, Id, Suspension_Stiffness);
+    MessageBody(datagram, destine, port, Id, ACC);
     Id._uint16 = 132;
-    MessageBody(datagram, destine, port, Id, Engine_MaxTorq);
+    MessageBody(datagram, destine, port, Id, Turn_indicator);
     Id._uint16 = 133;
     MessageBody(datagram, destine, port, Id, Car_Height);
     Id._uint16 = 134;
-    MessageBody(datagram, destine, port, Id, Car_Width);
+    MessageBody(datagram, destine, port, Id, speed_acc);
     Id._uint16 = 135;
-    MessageBody(datagram, destine, port, Id, Car_Mode);
+    MessageBody(datagram, destine, port, Id, emergency);
+    Id._uint16 = 0;
+    MessageBody(datagram, destine, port, Id, speed);
+    Id._uint16 = 3;
+    MessageBody(datagram, destine, port, Id, rpm);
 
     /*
     datagramCarModeId.resize(2);

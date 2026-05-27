@@ -3,6 +3,7 @@
 
 #include <includes.h>
 #define UDP_PORT_SEND 25000
+
 class UdpSocketSend : public QObject {
     Q_OBJECT
     QML_ELEMENT

@@ -1,5 +1,0 @@
-module Simterface
-typeinfo appSimterface.qmltypes
-prefer :/qt/qml/Simterface/
-Main 1.0 Main.qml
-

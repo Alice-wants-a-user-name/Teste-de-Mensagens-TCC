@@ -8,7 +8,7 @@ import QtQuick.tooling 1.2
 Module {
     Component {
         file: "udpSocketSend.h"
-        lineNumber: 6
+        lineNumber: 7
         name: "UdpSocketSend"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -16,7 +16,7 @@ Module {
         exportMetaObjectRevisions: [256]
         Method {
             name: "SendMessage"
-            lineNumber: 12
+            lineNumber: 13
             Parameter { name: "carMode"; type: "int" }
             Parameter { name: "IP"; type: "QString" }
             Parameter { name: "Port"; type: "int" }
